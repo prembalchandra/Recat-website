@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Recat-website/static/css/main.16f84adf.css",
+    "main.js": "/Recat-website/static/js/main.5abad08b.js",
+    "static/js/453.9dd71271.chunk.js": "/Recat-website/static/js/453.9dd71271.chunk.js",
+    "index.html": "/Recat-website/index.html",
+    "main.16f84adf.css.map": "/Recat-website/static/css/main.16f84adf.css.map",
+    "main.5abad08b.js.map": "/Recat-website/static/js/main.5abad08b.js.map",
+    "453.9dd71271.chunk.js.map": "/Recat-website/static/js/453.9dd71271.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16f84adf.css",
+    "static/js/main.5abad08b.js"
+  ]
+}
